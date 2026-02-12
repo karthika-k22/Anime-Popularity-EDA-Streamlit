@@ -1,0 +1,1001 @@
+anime_id,name,genre,episodes,rating,popularity,members
+1,Solo Leveling Movie,Romance,134,9.0,79,2448858
+2,Angel Beats Movie,Adventure,82,7.8,1000,4850746
+3,Apothecary Diaries,Fantasy,85,9.3,411,3840734
+4,Kaguya-sama Love is War Season 2,Sci-Fi,44,6.9,781,4983527
+5,Horimiya,Drama,89,7.4,461,158951
+6,Akame ga Kill Special Episode,Romance,148,8.2,184,3906701
+7,Kuroko no Basket Season 3,Action,141,8.9,970,4235405
+8,Vinland Saga Special Episode,Slice of Life,77,8.3,551,4720461
+9,Angel Beats Season 3,Drama,103,8.8,706,2341126
+10,Dragon Ball Z Season 3,Sports,106,7.8,759,2192901
+11,Anohana Season 3,Sci-Fi,73,9.0,173,1668124
+12,Kaguya-sama Love is War Special Episode,Fantasy,126,9.8,902,2233754
+13,Code Geass,Adventure,65,8.2,18,4584866
+14,The Rising of the Shield Hero Special Episode,Sci-Fi,106,6.8,705,1131723
+15,The Eminence in Shadow Season 2,Action,5,8.1,155,3164499
+16,Chainsaw Man Season 2,Thriller,38,7.3,943,3936207
+17,Anohana,Drama,35,9.3,194,2076562
+18,Hell's Paradise,Romance,129,7.1,35,4654973
+19,Fire Force Special Episode,Action,122,9.1,322,3061759
+20,Anohana,Comedy,79,6.7,502,4727824
+21,Neon Genesis Evangelion Movie,Thriller,5,9.2,701,4632256
+22,Anohana Season 3,Romance,10,7.6,913,2378631
+23,Angel Beats Special Episode,Sci-Fi,34,7.8,430,2199158
+24,Gintama Part 2,Drama,146,8.0,283,127785
+25,The Eminence in Shadow,Thriller,136,7.2,732,1051168
+26,Mob Psycho 100 Season 3,Adventure,22,8.7,327,3248484
+27,Haikyuu!!,Thriller,125,7.3,992,1337254
+28,Fire Force Movie,Adventure,108,7.7,176,2472222
+29,Akame ga Kill,Sci-Fi,36,9.8,239,1602221
+30,Death Note Special Episode,Romance,72,9.3,756,3962288
+31,Fullmetal Alchemist Brotherhood Season 2,Slice of Life,113,8.8,968,4775428
+32,Kaguya-sama Love is War Season 2,Thriller,139,8.3,28,2236992
+33,Dragon Ball Z Part 2,Thriller,50,9.2,566,4996933
+34,Chainsaw Man Special Episode,Romance,96,8.5,444,549003
+35,Mushoku Tensei Special Episode,Slice of Life,139,8.0,88,1652724
+36,Log Horizon,Sports,95,7.8,39,233807
+37,Blue Lock,Sci-Fi,81,7.4,516,928650
+38,86 Eighty-Six,Thriller,81,7.2,299,1091739
+39,Hell's Paradise,Slice of Life,80,8.6,34,3987732
+40,Black Clover Season 3,Slice of Life,93,7.9,87,1493567
+41,Clannad Special Episode,Action,123,7.1,960,2163175
+42,Toradora Part 2,Thriller,142,9.6,538,2451989
+43,Apothecary Diaries Season 3,Comedy,14,7.3,439,1704068
+44,One Piece Movie,Adventure,78,8.3,6,1520645
+45,86 Eighty-Six Season 2,Adventure,55,9.3,663,1326982
+46,Hell's Paradise Season 2,Drama,16,7.5,375,1960278
+47,Berserk Season 3,Sci-Fi,143,9.0,72,205284
+48,Fruits Basket Season 2,Slice of Life,112,9.0,206,2860410
+49,Zom 100 Special Episode,Action,5,8.5,776,4930187
+50,Summertime Rendering Season 3,Drama,110,7.1,150,1983927
+51,Golden Time Part 2,Slice of Life,110,7.4,233,4422314
+52,Dr. Stone Part 2,Sci-Fi,52,8.3,578,311882
+53,Weathering With You Movie,Adventure,14,8.9,386,2259005
+54,Vinland Saga Movie,Drama,15,9.7,134,1676596
+55,Fire Force Special Episode,Romance,56,7.9,382,1161055
+56,Code Geass Special Episode,Drama,80,7.8,819,1468132
+57,Noragami Season 3,Action,64,7.4,316,800896
+58,Black Clover Part 2,Romance,141,8.5,59,3526757
+59,Blue Lock,Action,104,7.3,7,4676944
+60,Vinland Saga Season 2,Adventure,9,7.3,924,4874837
+61,Neon Genesis Evangelion Season 2,Comedy,113,9.0,44,1521457
+62,Boruto,Adventure,92,7.0,493,2806816
+63,Golden Time Season 3,Action,54,8.3,210,824129
+64,Golden Time Season 3,Thriller,50,8.7,709,129094
+65,Haikyuu!! Movie,Fantasy,29,8.9,663,4897709
+66,Darling in the Franxx Part 2,Thriller,83,9.6,362,524612
+67,Gintama,Comedy,92,8.2,329,4452801
+68,Sword Art Online Part 2,Slice of Life,47,9.8,787,835415
+69,Tokyo Ghoul Movie,Sci-Fi,118,7.6,467,835215
+70,Solo Leveling Part 2,Sports,52,8.7,396,3404005
+71,My Hero Academia Movie,Drama,99,6.8,513,3785066
+72,Summertime Rendering Season 3,Adventure,21,9.9,344,4294293
+73,Fairy Tail Special Episode,Fantasy,4,9.6,431,615289
+74,Attack on Titan Special Episode,Adventure,104,7.1,241,1622367
+75,Dr. Stone Special Episode,Romance,15,9.6,731,490195
+76,Hell's Paradise Movie,Drama,48,7.7,738,3510950
+77,Golden Time,Comedy,33,9.3,812,1142604
+78,Code Geass Season 3,Drama,110,8.1,899,2546726
+79,Parasyte Part 2,Action,129,9.1,485,1448669
+80,Jujutsu Kaisen Movie,Sports,57,9.4,978,4038001
+81,Death Note Part 2,Slice of Life,70,8.6,577,4891469
+82,The Rising of the Shield Hero Part 2,Action,64,8.9,90,1972269
+83,Classroom of the Elite Season 2,Adventure,140,8.9,762,2310788
+84,Golden Time Part 2,Romance,57,8.5,357,4441527
+85,Vinland Saga Part 2,Action,108,7.9,826,1462326
+86,Blue Lock Movie,Sci-Fi,18,7.4,350,4845310
+87,86 Eighty-Six Movie,Sci-Fi,30,7.6,171,2803330
+88,Vinland Saga Season 2,Action,59,6.7,539,649355
+89,Frieren Beyond Journey's End Movie,Romance,140,9.8,770,3527388
+90,One Piece,Sci-Fi,93,8.7,787,4055938
+91,Spy x Family Special Episode,Comedy,120,6.8,591,1188773
+92,Re:Zero Part 2,Romance,96,7.2,806,3064946
+93,That Time I Got Reincarnated as a Slime Season 2,Comedy,132,8.2,483,488295
+94,No Game No Life Special Episode,Thriller,45,7.7,987,1468313
+95,Tokyo Revengers Special Episode,Romance,20,8.6,11,3024878
+96,Boruto Season 2,Fantasy,54,8.0,553,2443521
+97,Demon Slayer Season 3,Adventure,145,7.3,166,2991935
+98,Overlord,Fantasy,30,9.8,309,1329481
+99,Parasyte Movie,Adventure,88,9.9,965,1873169
+100,Code Geass Special Episode,Romance,18,7.7,130,3792572
+101,Overlord Movie,Romance,103,9.6,641,4400212
+102,Another Part 2,Thriller,76,9.3,457,2261401
+103,Hunter x Hunter Season 3,Fantasy,28,7.4,40,1167918
+104,That Time I Got Reincarnated as a Slime,Thriller,93,7.5,738,2283565
+105,My Hero Academia Part 2,Thriller,112,9.7,637,1125337
+106,Mob Psycho 100 Season 2,Slice of Life,140,9.1,317,2538573
+107,Golden Time Season 3,Slice of Life,112,9.1,158,3490512
+108,Code Geass Part 2,Fantasy,79,8.0,281,2640798
+109,Noragami,Romance,109,6.8,971,3751177
+110,Attack on Titan Season 2,Romance,117,8.7,860,4284286
+111,Jujutsu Kaisen Movie,Slice of Life,130,7.3,922,2154549
+112,Tokyo Ghoul Movie,Fantasy,148,7.1,75,2951628
+113,Parasyte Season 2,Sports,77,9.6,645,1457744
+114,My Hero Academia Special Episode,Action,85,9.1,185,3682080
+115,Erased Movie,Fantasy,52,8.7,955,1908400
+116,Oregairu Season 3,Comedy,36,6.8,170,3998908
+117,Chainsaw Man Season 2,Action,137,9.3,358,3282038
+118,Overlord Season 2,Thriller,7,7.0,673,1053349
+119,The Promised Neverland Special Episode,Fantasy,89,8.7,357,4525824
+120,The Promised Neverland Movie,Fantasy,132,7.6,308,1252729
+121,Summertime Rendering Special Episode,Drama,16,7.7,647,2039930
+122,Parasyte Movie,Romance,62,8.1,403,184320
+123,That Time I Got Reincarnated as a Slime,Comedy,4,9.7,118,1916576
+124,One Punch Man,Sports,117,9.8,922,4533939
+125,Darling in the Franxx,Comedy,111,7.4,568,2499468
+126,Made in Abyss,Fantasy,121,8.5,541,830919
+127,Noragami Movie,Romance,114,9.8,515,4958010
+128,Another Season 3,Fantasy,76,7.6,868,4567674
+129,Classroom of the Elite Part 2,Action,12,7.0,883,4296369
+130,Tokyo Revengers Season 3,Slice of Life,129,6.5,710,336008
+131,Akame ga Kill Season 3,Comedy,49,7.5,618,2949730
+132,Mob Psycho 100 Season 3,Drama,3,6.8,223,4200989
+133,That Time I Got Reincarnated as a Slime,Romance,2,8.0,574,1985066
+134,Fairy Tail Season 2,Action,131,7.7,277,1717710
+135,Blue Lock Movie,Romance,73,7.4,185,3344897
+136,Tokyo Revengers Season 2,Sports,86,8.1,593,3658958
+137,Demon Slayer Season 2,Action,52,6.8,795,1573411
+138,Log Horizon Special Episode,Fantasy,148,8.5,700,4331101
+139,Bleach Part 2,Drama,7,8.5,421,4127741
+140,Naruto Shippuden Part 2,Romance,98,8.8,481,798441
+141,Noragami Part 2,Sci-Fi,144,8.6,189,1162140
+142,Steins;Gate Special Episode,Slice of Life,11,9.1,299,3212023
+143,The Promised Neverland Special Episode,Drama,120,9.6,970,2820677
+144,Toradora Season 3,Adventure,56,8.3,546,2357876
+145,Overlord Movie,Romance,96,8.3,835,1797136
+146,Haikyuu!! Season 3,Comedy,66,8.4,450,2242924
+147,Darling in the Franxx,Sports,150,7.9,696,240635
+148,Fairy Tail Special Episode,Slice of Life,40,7.3,612,676585
+149,Clannad,Slice of Life,80,8.5,562,1630795
+150,My Hero Academia,Sports,74,8.3,667,2920554
+151,Cowboy Bebop Special Episode,Sci-Fi,108,7.9,139,2905768
+152,Black Clover Part 2,Action,73,9.6,340,3665453
+153,Tokyo Revengers Part 2,Action,117,9.8,822,1154134
+154,Spy x Family Season 2,Comedy,73,7.9,513,2668408
+155,Black Clover Special Episode,Fantasy,108,9.6,314,399981
+156,Tokyo Ghoul,Action,100,8.6,787,3413107
+157,Neon Genesis Evangelion,Slice of Life,94,9.5,146,3407618
+158,Zom 100 Part 2,Romance,8,7.9,283,3801735
+159,Code Geass Part 2,Sci-Fi,46,7.7,945,1829514
+160,Dr. Stone Season 3,Fantasy,97,9.3,355,177916
+161,Vinland Saga Season 3,Slice of Life,80,9.8,83,1560478
+162,Mob Psycho 100 Movie,Drama,33,9.9,897,1667385
+163,That Time I Got Reincarnated as a Slime Part 2,Slice of Life,58,8.3,325,4957324
+164,Spy x Family,Action,127,8.2,386,3550704
+165,That Time I Got Reincarnated as a Slime Season 2,Action,129,9.2,860,3734906
+166,Akame ga Kill Season 3,Sci-Fi,17,9.4,930,4879336
+167,Komi Can't Communicate Part 2,Drama,53,9.7,738,302072
+168,86 Eighty-Six Movie,Slice of Life,29,9.6,91,899332
+169,Toradora Part 2,Slice of Life,2,6.7,305,1889233
+170,Oregairu,Drama,39,6.8,737,2008028
+171,Berserk Special Episode,Romance,129,8.2,392,3858687
+172,Sword Art Online Movie,Thriller,12,7.2,540,354394
+173,Another,Romance,111,8.0,891,4313554
+174,Overlord Season 2,Romance,51,6.8,610,879255
+175,Clannad Season 2,Drama,126,7.6,520,568996
+176,Death Note Season 2,Sports,82,9.2,644,156946
+177,Zom 100 Season 2,Sci-Fi,80,7.0,212,2835773
+178,Demon Slayer Part 2,Sports,64,8.5,724,1359289
+179,Erased Season 2,Romance,10,8.4,758,180273
+180,Dragon Ball Z Special Episode,Comedy,82,7.4,543,4371775
+181,Anohana,Comedy,68,8.2,951,3574408
+182,Jujutsu Kaisen Special Episode,Adventure,2,8.9,233,1359359
+183,Parasyte Special Episode,Action,86,7.4,906,3389878
+184,Mob Psycho 100 Movie,Action,39,7.4,532,3827684
+185,Naruto Shippuden Part 2,Fantasy,6,7.4,728,2794393
+186,Mob Psycho 100 Part 2,Adventure,78,7.5,5,490102
+187,Darling in the Franxx,Drama,75,9.6,740,2103138
+188,Fairy Tail Season 2,Fantasy,69,9.7,696,1285255
+189,Horimiya Part 2,Drama,116,7.4,722,4430760
+190,Hell's Paradise,Fantasy,94,6.6,539,2168791
+191,Summertime Rendering Movie,Sci-Fi,115,8.3,565,511004
+192,Overlord,Sports,137,6.5,934,2170768
+193,Hunter x Hunter Season 2,Fantasy,63,9.8,660,165942
+194,Demon Slayer Part 2,Romance,74,7.7,124,1043361
+195,Black Clover,Action,8,9.5,398,3186885
+196,Angel Beats Part 2,Romance,7,7.6,478,522032
+197,Mushoku Tensei Special Episode,Romance,42,8.7,895,941092
+198,Overlord Special Episode,Action,35,7.6,557,3394289
+199,Classroom of the Elite Movie,Drama,109,7.3,647,1832504
+200,That Time I Got Reincarnated as a Slime Movie,Action,32,7.9,597,3505055
+201,Summertime Rendering Season 3,Slice of Life,51,7.6,436,4172488
+202,Fullmetal Alchemist Brotherhood,Comedy,38,6.7,693,2000926
+203,Another Movie,Slice of Life,60,8.4,91,3295112
+204,Edens Zero Season 3,Drama,116,9.3,463,761271
+205,Kaguya-sama Love is War Movie,Comedy,133,9.0,650,3859649
+206,Slam Dunk Season 3,Comedy,82,7.8,110,2416226
+207,Sword Art Online Movie,Adventure,19,8.4,564,2398195
+208,Naruto Movie,Fantasy,36,7.3,528,1573655
+209,Summertime Rendering Season 3,Comedy,60,9.6,3,3861083
+210,Neon Genesis Evangelion Special Episode,Slice of Life,6,6.5,336,883131
+211,Oregairu Part 2,Action,149,6.9,878,172586
+212,Code Geass Movie,Thriller,127,6.9,6,1526907
+213,The Promised Neverland Movie,Action,19,6.6,918,3542275
+214,Your Name Part 2,Thriller,68,7.4,197,415031
+215,Summertime Rendering Part 2,Sci-Fi,14,9.7,91,269059
+216,Angel Beats Part 2,Action,118,8.6,168,4509173
+217,Clannad Season 3,Drama,91,7.3,158,1541316
+218,Dr. Stone,Comedy,137,7.6,246,1324817
+219,Blue Lock Part 2,Romance,29,6.8,610,2657255
+220,Komi Can't Communicate Part 2,Drama,125,8.9,170,1671091
+221,Fairy Tail Season 3,Slice of Life,132,9.3,581,2448553
+222,Hell's Paradise Part 2,Sports,60,8.5,187,2664147
+223,Weathering With You Movie,Romance,71,7.7,837,2504064
+224,Re:Zero,Comedy,22,6.9,308,1178554
+225,Fullmetal Alchemist Brotherhood,Drama,45,8.0,608,2626663
+226,Re:Zero Season 2,Comedy,108,9.7,635,4886019
+227,Blue Lock Movie,Thriller,72,8.0,869,3601739
+228,Darling in the Franxx,Action,75,9.1,225,3625349
+229,Dragon Ball Z Special Episode,Sci-Fi,55,7.2,727,4756121
+230,Berserk Special Episode,Adventure,59,7.4,386,3364587
+231,Bleach Movie,Action,114,7.4,380,3072838
+232,The Eminence in Shadow Part 2,Adventure,96,8.1,409,4082176
+233,Fairy Tail,Sports,48,9.1,335,3467972
+234,Blue Lock Part 2,Adventure,118,8.1,746,3358959
+235,The Eminence in Shadow Part 2,Slice of Life,22,8.1,426,4637195
+236,One Punch Man Season 3,Sci-Fi,143,8.0,459,3389745
+237,The Rising of the Shield Hero Special Episode,Adventure,87,9.5,120,675012
+238,Cowboy Bebop Special Episode,Sci-Fi,25,9.0,915,2224894
+239,The Eminence in Shadow Season 2,Sports,149,8.9,401,1987958
+240,Neon Genesis Evangelion Season 2,Action,143,6.9,981,3106790
+241,Neon Genesis Evangelion Part 2,Slice of Life,104,8.8,250,1122622
+242,Komi Can't Communicate Season 3,Adventure,103,9.5,251,4911816
+243,Spy x Family Special Episode,Fantasy,80,8.6,43,284929
+244,Jujutsu Kaisen Movie,Slice of Life,18,9.5,429,3247180
+245,Parasyte Part 2,Comedy,86,7.4,613,1185400
+246,Fire Force Season 2,Thriller,74,7.2,550,3082780
+247,Noragami,Thriller,11,7.0,227,4986737
+248,Kuroko no Basket Part 2,Thriller,141,8.3,868,616262
+249,Solo Leveling Movie,Thriller,42,6.8,622,2342056
+250,Berserk Season 2,Sports,131,6.8,696,1805067
+251,Dragon Ball Z Season 2,Action,7,6.6,11,4997440
+252,Your Name Season 2,Thriller,49,7.7,726,1965139
+253,Weathering With You Part 2,Sci-Fi,3,9.6,932,963358
+254,Blue Lock Season 2,Thriller,78,7.0,553,574918
+255,Solo Leveling Season 2,Romance,59,7.8,563,2934119
+256,The Rising of the Shield Hero Movie,Thriller,123,6.8,413,1541130
+257,The Rising of the Shield Hero Season 2,Romance,22,7.8,311,4770252
+258,Made in Abyss Movie,Drama,134,9.2,252,3247773
+259,Oregairu Season 2,Sci-Fi,85,8.6,6,3794086
+260,Chainsaw Man Part 2,Drama,78,9.6,715,3823071
+261,Black Clover,Drama,93,9.6,314,955085
+262,Zom 100 Movie,Slice of Life,139,7.9,183,2457239
+263,Vinland Saga,Sci-Fi,132,8.5,362,574874
+264,Summertime Rendering Part 2,Drama,134,6.5,795,2633019
+265,Jujutsu Kaisen Special Episode,Adventure,128,7.0,414,668408
+266,Solo Leveling Season 2,Sci-Fi,35,9.6,486,3407611
+267,Code Geass,Drama,117,7.3,516,2967506
+268,Naruto Shippuden,Drama,37,6.8,735,1160646
+269,One Punch Man,Adventure,29,8.5,467,3962248
+270,Fire Force Special Episode,Slice of Life,112,6.8,15,4104975
+271,Zom 100 Special Episode,Action,74,8.3,358,1675537
+272,86 Eighty-Six,Comedy,67,7.6,876,490342
+273,Neon Genesis Evangelion Season 3,Fantasy,73,8.2,436,1563317
+274,Cowboy Bebop Movie,Slice of Life,30,9.2,270,2452985
+275,Oregairu Movie,Adventure,1,9.1,926,3699473
+276,Darling in the Franxx Movie,Thriller,43,6.7,920,1933810
+277,Darling in the Franxx Movie,Adventure,134,8.0,329,1002791
+278,Summertime Rendering,Fantasy,19,9.8,763,1877162
+279,Cowboy Bebop,Drama,128,9.4,959,508295
+280,Overlord Season 3,Slice of Life,86,7.5,484,4580340
+281,Dragon Ball Z Season 3,Drama,66,9.6,364,1290498
+282,Tokyo Ghoul Part 2,Sports,145,8.2,974,1547450
+283,My Hero Academia,Slice of Life,140,7.6,813,897224
+284,Apothecary Diaries Season 3,Fantasy,139,9.2,943,1998283
+285,Classroom of the Elite Season 2,Comedy,12,9.1,958,1226876
+286,Fire Force,Adventure,27,7.0,716,289127
+287,Jujutsu Kaisen Part 2,Fantasy,124,8.5,744,4199785
+288,Oregairu Special Episode,Adventure,27,6.5,338,560419
+289,Dragon Ball Super Part 2,Fantasy,70,8.4,340,1273235
+290,Hunter x Hunter Part 2,Thriller,20,9.5,740,2389115
+291,Fruits Basket,Fantasy,49,9.0,583,468357
+292,One Piece,Romance,80,6.8,611,3537150
+293,Attack on Titan Special Episode,Comedy,88,8.2,919,841844
+294,Dragon Ball Z,Comedy,22,7.9,231,4066982
+295,One Piece,Adventure,10,7.8,340,527324
+296,86 Eighty-Six Special Episode,Fantasy,2,8.6,969,161498
+297,Komi Can't Communicate Season 2,Sports,136,8.9,696,2249448
+298,Solo Leveling Season 2,Thriller,108,9.5,223,2845730
+299,Vinland Saga Movie,Sports,46,7.5,223,3761020
+300,Kaguya-sama Love is War,Fantasy,96,9.0,375,2417759
+301,Attack on Titan,Action,94,8.9,692,3805121
+302,Demon Slayer Season 2,Drama,77,8.4,909,4678152
+303,Frieren Beyond Journey's End Special Episode,Sports,34,8.0,921,2917670
+304,Zom 100,Comedy,32,9.6,268,4871366
+305,Slam Dunk,Sports,64,7.3,808,1757277
+306,Log Horizon Movie,Slice of Life,116,8.1,685,3541700
+307,Overlord,Sports,2,7.1,612,602501
+308,Code Geass Part 2,Slice of Life,70,7.8,714,2337617
+309,Your Name,Action,35,8.1,366,2103122
+310,Another Special Episode,Comedy,103,9.5,443,2758350
+311,86 Eighty-Six,Romance,77,7.9,562,2932060
+312,Kuroko no Basket Part 2,Sci-Fi,64,8.7,932,2447045
+313,The Rising of the Shield Hero Movie,Thriller,37,9.2,43,1199220
+314,Horimiya Part 2,Drama,1,6.5,812,3899166
+315,Noragami Season 3,Thriller,23,9.7,531,245774
+316,Tokyo Revengers Season 3,Thriller,92,7.0,897,1363674
+317,Dr. Stone,Thriller,4,6.6,103,2010470
+318,Hunter x Hunter Season 2,Sci-Fi,72,9.3,339,1795103
+319,Sword Art Online,Sports,60,9.8,515,1276056
+320,Zom 100 Season 2,Thriller,53,9.1,225,3503432
+321,Slam Dunk Special Episode,Comedy,143,9.9,422,3414983
+322,Anohana Part 2,Romance,100,7.1,513,1654350
+323,Steins;Gate Movie,Sci-Fi,52,8.8,877,1355072
+324,Cowboy Bebop Season 3,Sports,121,9.4,145,4376714
+325,Classroom of the Elite,Romance,40,8.4,873,4838075
+326,My Hero Academia Season 3,Drama,42,8.5,544,3587978
+327,Frieren Beyond Journey's End Season 3,Sports,72,9.6,1,1451423
+328,Made in Abyss Season 2,Adventure,34,9.0,146,1813903
+329,Komi Can't Communicate Movie,Comedy,31,9.7,288,2430250
+330,Attack on Titan Movie,Romance,118,8.0,643,2422734
+331,Clannad Season 3,Drama,140,8.2,398,2613668
+332,Vinland Saga Season 3,Fantasy,118,7.3,601,1694742
+333,86 Eighty-Six Season 2,Drama,134,7.3,55,2665071
+334,Apothecary Diaries Season 3,Sports,130,7.8,840,1405241
+335,Fire Force Season 2,Comedy,101,7.8,704,4719413
+336,Solo Leveling Special Episode,Slice of Life,60,8.6,148,2649739
+337,Anohana Movie,Sports,18,7.0,380,3394486
+338,Weathering With You Season 2,Comedy,29,8.5,530,1514876
+339,Weathering With You Part 2,Sports,19,9.1,451,3373963
+340,Vinland Saga Season 3,Adventure,82,8.1,709,898261
+341,Zom 100,Sports,66,7.0,747,2566220
+342,Hunter x Hunter Special Episode,Drama,34,7.0,183,3428617
+343,Fire Force Part 2,Action,77,8.9,108,1175636
+344,Tokyo Revengers Season 2,Thriller,53,9.7,243,4142115
+345,Log Horizon Part 2,Thriller,67,8.0,402,2218225
+346,Hell's Paradise Movie,Sci-Fi,41,7.7,585,1679512
+347,86 Eighty-Six Special Episode,Comedy,36,7.5,636,3465267
+348,Edens Zero Movie,Action,90,7.0,616,1199393
+349,Death Note Season 2,Comedy,63,9.4,439,902467
+350,Anohana Special Episode,Slice of Life,24,8.4,431,639236
+351,Death Note Part 2,Sci-Fi,136,6.6,402,4306667
+352,Steins;Gate Season 3,Romance,79,9.0,820,2082348
+353,Boruto Part 2,Comedy,124,7.7,377,674246
+354,Fairy Tail Part 2,Romance,125,8.8,638,3268009
+355,Parasyte Movie,Comedy,88,8.8,837,3436742
+356,Bleach Season 2,Slice of Life,99,8.2,532,2915999
+357,Code Geass,Adventure,70,8.3,649,2335282
+358,Spy x Family Special Episode,Drama,66,9.4,560,2362278
+359,Tokyo Revengers Movie,Thriller,58,9.0,985,2220815
+360,Made in Abyss Part 2,Comedy,10,9.7,859,612327
+361,Toradora Special Episode,Sports,58,8.6,411,896110
+362,Tokyo Ghoul Part 2,Action,51,9.7,738,1014961
+363,Your Name Season 2,Sports,41,9.8,159,4573817
+364,Erased Season 3,Comedy,96,8.3,341,3000414
+365,The Eminence in Shadow,Sci-Fi,50,9.5,773,2275571
+366,Bleach Thousand-Year Blood War Special Episode,Drama,129,8.6,38,3032870
+367,Summertime Rendering Movie,Adventure,76,9.3,71,2659947
+368,Parasyte Season 3,Sci-Fi,18,9.0,881,2952399
+369,Re:Zero Season 2,Sports,70,8.1,982,2215621
+370,Overlord Season 3,Romance,61,7.0,931,1523998
+371,86 Eighty-Six Part 2,Drama,39,8.3,639,2882178
+372,Fullmetal Alchemist Brotherhood Season 2,Action,103,9.3,273,887615
+373,Frieren Beyond Journey's End Season 2,Fantasy,142,9.5,457,235047
+374,Slam Dunk Part 2,Thriller,93,7.3,347,697561
+375,Kaguya-sama Love is War Part 2,Fantasy,111,8.9,6,2777524
+376,Steins;Gate Special Episode,Romance,49,7.7,546,2195180
+377,Angel Beats Special Episode,Sports,69,6.8,226,294350
+378,The Promised Neverland Special Episode,Slice of Life,37,8.8,913,261185
+379,Solo Leveling Season 3,Thriller,37,6.9,92,258385
+380,Gintama Part 2,Romance,6,8.6,436,1181488
+381,The Rising of the Shield Hero,Action,106,7.5,8,811068
+382,Attack on Titan,Action,20,9.4,922,1098019
+383,Zom 100 Special Episode,Drama,100,8.4,900,3140415
+384,Jujutsu Kaisen Season 3,Sports,13,7.7,450,381961
+385,Re:Zero Season 3,Romance,80,9.8,268,3299285
+386,Mob Psycho 100 Part 2,Sci-Fi,147,7.0,390,3290344
+387,Cowboy Bebop Season 3,Fantasy,12,7.5,90,2737274
+388,Kaguya-sama Love is War Part 2,Adventure,46,7.9,645,2544130
+389,Jujutsu Kaisen Season 2,Thriller,69,7.7,300,3356169
+390,Dragon Ball Z,Adventure,52,8.9,887,487167
+391,Angel Beats Season 2,Sports,87,7.7,832,3611518
+392,Classroom of the Elite Movie,Action,65,9.4,133,2524918
+393,Vinland Saga Part 2,Drama,104,9.0,331,2929538
+394,Fairy Tail Special Episode,Sports,141,9.0,756,487918
+395,Apothecary Diaries Special Episode,Comedy,143,7.1,42,1345011
+396,Dragon Ball Super,Action,40,9.3,368,306252
+397,Classroom of the Elite Movie,Action,65,7.7,93,4791071
+398,Bleach Movie,Adventure,127,8.1,737,2558503
+399,Weathering With You Season 3,Romance,20,8.8,287,692067
+400,Dr. Stone Season 2,Adventure,126,8.1,372,2706565
+401,Slam Dunk Season 2,Sci-Fi,88,6.7,915,3485628
+402,Golden Time Special Episode,Drama,60,7.7,177,3472400
+403,Oregairu Movie,Thriller,150,7.5,617,744560
+404,Spy x Family,Sports,70,8.4,931,3805522
+405,Haikyuu!!,Action,87,7.8,195,1181366
+406,Spy x Family Special Episode,Slice of Life,121,7.2,226,3770272
+407,Mushoku Tensei Special Episode,Drama,103,9.6,48,2326593
+408,Edens Zero Part 2,Comedy,127,8.6,204,3658646
+409,Zom 100 Season 3,Adventure,119,9.8,39,1283316
+410,Sword Art Online Movie,Sci-Fi,108,6.7,361,2273335
+411,No Game No Life Special Episode,Fantasy,87,9.3,884,2759589
+412,One Piece,Fantasy,141,8.7,22,1699629
+413,Apothecary Diaries Special Episode,Comedy,133,8.4,689,2140627
+414,Made in Abyss Season 2,Slice of Life,26,6.9,278,3121746
+415,Bleach Part 2,Slice of Life,88,8.3,40,1183037
+416,Fire Force Movie,Thriller,43,8.7,690,3353597
+417,Clannad Season 3,Action,108,7.0,745,2560908
+418,Steins;Gate Movie,Sci-Fi,99,9.1,885,3177778
+419,Weathering With You Season 3,Sports,28,8.3,682,1704867
+420,Boruto,Comedy,67,7.4,71,1240609
+421,The Promised Neverland Part 2,Comedy,132,8.8,844,610750
+422,Dragon Ball Z Special Episode,Sports,9,7.0,911,1555614
+423,Vinland Saga Part 2,Adventure,103,7.5,248,1499918
+424,Clannad Season 2,Adventure,97,8.6,246,845378
+425,Hell's Paradise Season 3,Action,148,6.7,367,2105679
+426,Zom 100 Season 3,Sci-Fi,126,6.8,643,2146267
+427,Tokyo Ghoul Special Episode,Action,148,6.7,46,3495635
+428,Golden Time Movie,Adventure,116,8.4,393,1532072
+429,Mushoku Tensei Season 3,Action,78,7.6,881,2268036
+430,Mushoku Tensei Part 2,Romance,62,6.8,878,3751031
+431,Black Clover Special Episode,Comedy,109,9.5,511,3102311
+432,Black Clover,Thriller,134,7.9,914,2633248
+433,Naruto Special Episode,Sports,137,9.2,799,3017520
+434,Made in Abyss Part 2,Comedy,89,8.9,959,4645650
+435,Summertime Rendering Season 2,Slice of Life,27,9.5,618,1722918
+436,Vinland Saga Season 2,Thriller,122,9.4,314,3372126
+437,My Hero Academia Part 2,Action,4,8.3,812,3191410
+438,Erased Season 3,Comedy,146,9.5,978,1005803
+439,Oregairu Movie,Sports,46,7.2,705,709396
+440,Code Geass Movie,Slice of Life,89,8.6,593,4307371
+441,Neon Genesis Evangelion Part 2,Thriller,91,8.0,165,4113148
+442,Classroom of the Elite Season 3,Fantasy,99,7.1,988,3330822
+443,Hunter x Hunter Movie,Sports,140,9.5,722,1456466
+444,Angel Beats Season 3,Fantasy,53,9.6,484,3181529
+445,Solo Leveling Part 2,Sci-Fi,41,9.5,17,887742
+446,Bleach Thousand-Year Blood War,Romance,145,9.5,798,4247650
+447,Overlord Part 2,Comedy,15,9.3,177,1692091
+448,Kuroko no Basket,Sci-Fi,115,6.8,792,2867175
+449,Weathering With You Part 2,Comedy,7,8.4,610,4905442
+450,Classroom of the Elite Season 2,Slice of Life,26,8.7,220,1443110
+451,The Rising of the Shield Hero Season 2,Thriller,80,9.5,637,4341478
+452,Toradora Special Episode,Romance,4,9.4,732,2135638
+453,That Time I Got Reincarnated as a Slime Movie,Sports,114,9.0,981,2488267
+454,Gintama Season 3,Slice of Life,12,8.6,122,1356898
+455,One Punch Man Part 2,Romance,102,7.3,360,2445798
+456,Vinland Saga Part 2,Drama,120,6.8,988,4976278
+457,Demon Slayer Movie,Drama,145,9.6,383,1024350
+458,Edens Zero Special Episode,Fantasy,69,9.1,179,2252822
+459,Code Geass Season 3,Adventure,58,7.3,34,2637342
+460,Noragami,Sports,82,7.5,328,3814697
+461,Sword Art Online Special Episode,Fantasy,59,8.2,442,833511
+462,Log Horizon Special Episode,Drama,56,7.2,972,2784903
+463,Noragami Part 2,Comedy,117,8.4,438,590764
+464,Jujutsu Kaisen Season 3,Thriller,117,7.1,123,3166114
+465,Demon Slayer Season 3,Sports,92,7.3,588,4693849
+466,Log Horizon Season 2,Adventure,67,7.8,772,1090528
+467,Dragon Ball Super Season 2,Drama,32,7.2,944,4690263
+468,Kaguya-sama Love is War Part 2,Action,76,9.8,649,3004745
+469,Classroom of the Elite Part 2,Sports,121,9.2,453,3255599
+470,Golden Time Special Episode,Sports,49,7.5,885,1794086
+471,The Promised Neverland,Sci-Fi,46,9.0,14,3828839
+472,Clannad Movie,Adventure,24,9.0,418,228745
+473,Demon Slayer Special Episode,Comedy,71,7.6,644,3311191
+474,No Game No Life Season 3,Thriller,129,9.0,760,1773549
+475,Komi Can't Communicate Special Episode,Drama,31,6.7,302,1176756
+476,Edens Zero Part 2,Fantasy,10,6.8,739,703579
+477,Sword Art Online Part 2,Sci-Fi,85,7.5,378,1056493
+478,Vinland Saga Part 2,Comedy,56,8.6,735,2854102
+479,Akame ga Kill Season 3,Fantasy,72,9.7,722,777151
+480,Kaguya-sama Love is War Special Episode,Slice of Life,128,7.7,644,687711
+481,Your Name Special Episode,Thriller,147,8.2,656,4797343
+482,Bleach Movie,Sports,106,7.7,193,1466058
+483,Log Horizon Season 2,Adventure,120,9.6,495,3111310
+484,Summertime Rendering Season 3,Comedy,127,8.0,392,1529389
+485,Fire Force,Action,131,7.8,471,4821565
+486,Golden Time Movie,Fantasy,145,8.7,396,2587189
+487,Log Horizon Special Episode,Slice of Life,26,8.4,257,1204721
+488,Overlord Season 2,Comedy,81,6.8,618,2771963
+489,Clannad,Drama,94,7.4,769,3660752
+490,Weathering With You Season 3,Drama,83,7.2,795,4675737
+491,Death Note Special Episode,Fantasy,38,8.6,95,1735773
+492,Spy x Family,Thriller,124,6.7,650,691890
+493,Blue Lock,Slice of Life,30,8.2,574,883291
+494,Chainsaw Man,Drama,79,7.9,502,2836117
+495,Toradora,Romance,2,8.7,377,4192043
+496,Log Horizon Season 2,Sci-Fi,59,8.9,203,1276954
+497,Summertime Rendering Season 2,Comedy,116,8.8,434,813749
+498,Bleach Thousand-Year Blood War,Action,84,9.4,30,3002659
+499,Bleach Thousand-Year Blood War,Action,131,8.0,336,2798620
+500,The Promised Neverland Part 2,Drama,1,8.4,38,4224075
+501,Gintama,Sports,7,8.0,453,3496803
+502,My Hero Academia Season 3,Adventure,110,6.5,138,254957
+503,Cowboy Bebop Season 3,Slice of Life,108,8.1,567,1550684
+504,Dragon Ball Super Season 2,Romance,13,6.6,525,2914542
+505,Apothecary Diaries Season 2,Sci-Fi,49,8.2,991,3781603
+506,Edens Zero Part 2,Slice of Life,73,6.7,922,2522358
+507,Gintama Season 2,Drama,6,8.3,571,1216814
+508,Fruits Basket,Drama,51,6.9,597,2045062
+509,Classroom of the Elite Special Episode,Drama,30,7.9,870,3608666
+510,Made in Abyss Special Episode,Thriller,91,6.9,531,601022
+511,Darling in the Franxx Part 2,Slice of Life,101,6.9,834,4026985
+512,Mob Psycho 100 Movie,Fantasy,76,8.1,407,442678
+513,One Piece Special Episode,Romance,2,9.0,279,3334046
+514,Dragon Ball Z Special Episode,Action,73,9.6,213,4848813
+515,Naruto Season 3,Fantasy,112,9.5,217,3412995
+516,One Piece Special Episode,Romance,13,9.5,32,2839035
+517,Hunter x Hunter Season 2,Slice of Life,144,6.7,334,3292229
+518,Neon Genesis Evangelion Movie,Action,23,6.5,757,2872173
+519,Darling in the Franxx Movie,Slice of Life,96,8.9,188,4974799
+520,Haikyuu!!,Sports,88,8.8,25,4465501
+521,Summertime Rendering Special Episode,Sci-Fi,95,7.2,738,2735563
+522,The Eminence in Shadow Season 3,Romance,7,9.4,45,1663284
+523,Bleach Thousand-Year Blood War Special Episode,Drama,137,8.6,4,344218
+524,Bleach Season 3,Romance,43,7.6,163,904158
+525,Summertime Rendering Special Episode,Sports,41,6.7,438,2274057
+526,Black Clover Season 3,Thriller,49,6.8,663,1896123
+527,Fullmetal Alchemist Brotherhood Season 2,Sports,142,7.4,656,2873156
+528,Kaguya-sama Love is War,Romance,123,8.0,323,1312909
+529,Another Part 2,Drama,23,8.0,220,1217568
+530,Overlord Season 2,Fantasy,74,9.8,228,510548
+531,Chainsaw Man Special Episode,Fantasy,75,7.6,921,855319
+532,Classroom of the Elite Part 2,Sci-Fi,68,8.2,843,2593320
+533,Fullmetal Alchemist Brotherhood Part 2,Adventure,109,8.0,187,1308644
+534,Noragami Movie,Adventure,132,9.0,196,4060288
+535,Sword Art Online Season 3,Sports,56,9.7,878,585229
+536,Log Horizon,Adventure,20,8.8,401,308042
+537,Berserk Part 2,Adventure,11,8.2,948,1854668
+538,Overlord Season 3,Sports,30,9.3,939,2767662
+539,Log Horizon,Action,132,9.2,493,4087791
+540,Golden Time,Sports,88,6.7,385,790422
+541,Clannad Season 3,Fantasy,9,6.7,80,3922598
+542,Toradora Part 2,Romance,136,7.5,715,2132745
+543,Vinland Saga,Adventure,31,7.6,22,1495157
+544,Naruto Special Episode,Slice of Life,49,8.1,67,3288870
+545,Steins;Gate Season 3,Sci-Fi,110,6.9,27,4823034
+546,Steins;Gate Season 3,Adventure,128,9.1,520,3554181
+547,Demon Slayer,Action,2,9.5,108,4180070
+548,That Time I Got Reincarnated as a Slime Special Episode,Adventure,133,6.8,836,4438781
+549,Kuroko no Basket Part 2,Slice of Life,70,7.0,770,3733026
+550,No Game No Life Special Episode,Sports,12,9.0,59,4631693
+551,Clannad Part 2,Adventure,125,9.1,213,2986321
+552,Sword Art Online Part 2,Action,135,8.2,723,2346193
+553,Noragami Movie,Thriller,37,7.0,514,1810426
+554,Your Name Season 2,Action,61,7.8,934,1904911
+555,One Punch Man Part 2,Slice of Life,46,6.6,107,4545855
+556,Made in Abyss Movie,Romance,124,9.3,100,3176365
+557,Frieren Beyond Journey's End,Comedy,39,7.0,590,1335465
+558,Golden Time Season 2,Slice of Life,74,9.6,268,1309259
+559,Fire Force Movie,Action,2,9.6,774,3486843
+560,That Time I Got Reincarnated as a Slime Special Episode,Adventure,10,8.3,691,2781520
+561,Blue Lock,Adventure,127,8.0,777,4813465
+562,Fairy Tail Movie,Fantasy,147,9.2,978,3440753
+563,Neon Genesis Evangelion Part 2,Sci-Fi,28,9.7,700,2648069
+564,Toradora Season 2,Adventure,100,7.1,777,1692117
+565,One Punch Man Special Episode,Romance,12,9.6,198,2259291
+566,Hunter x Hunter Part 2,Adventure,8,9.7,127,3859942
+567,The Promised Neverland Special Episode,Drama,4,9.0,158,724254
+568,Dr. Stone Movie,Sports,70,7.9,487,3954006
+569,Akame ga Kill Season 2,Thriller,3,8.3,508,3811548
+570,Demon Slayer Season 2,Fantasy,44,9.2,458,3998108
+571,Your Name,Comedy,136,7.1,75,262531
+572,Zom 100 Movie,Adventure,46,7.4,112,461571
+573,Sword Art Online Part 2,Sci-Fi,122,7.4,281,3938293
+574,Gintama Special Episode,Adventure,141,7.3,855,4482436
+575,Dragon Ball Super Season 2,Romance,61,9.4,789,4689218
+576,Hunter x Hunter Special Episode,Sports,110,7.1,90,1174583
+577,Parasyte Part 2,Fantasy,33,8.6,656,2627684
+578,Cowboy Bebop Season 3,Drama,11,9.4,266,4911018
+579,Solo Leveling Special Episode,Sci-Fi,103,7.7,351,1298134
+580,Apothecary Diaries Season 3,Fantasy,31,9.3,791,1547986
+581,The Promised Neverland Movie,Action,115,9.4,79,1979231
+582,Zom 100,Thriller,51,7.1,16,3475192
+583,Dragon Ball Z Part 2,Adventure,130,7.8,242,1506105
+584,Apothecary Diaries Part 2,Comedy,87,7.8,686,373874
+585,The Promised Neverland Part 2,Comedy,34,9.2,400,2200959
+586,Akame ga Kill Season 3,Sci-Fi,40,9.9,961,853643
+587,Slam Dunk Part 2,Action,67,7.5,409,1243066
+588,Mushoku Tensei Part 2,Comedy,42,7.5,247,2323458
+589,Dr. Stone Part 2,Romance,106,9.0,597,1796932
+590,Slam Dunk Season 2,Slice of Life,26,6.7,826,4514785
+591,Oregairu Special Episode,Action,107,9.1,564,4589653
+592,Steins;Gate,Comedy,141,8.5,210,2249529
+593,Noragami Part 2,Comedy,62,8.5,164,3689223
+594,The Promised Neverland Movie,Fantasy,70,7.0,490,4211110
+595,The Rising of the Shield Hero Part 2,Sports,106,7.0,813,426719
+596,Zom 100,Comedy,101,7.6,337,4892526
+597,Erased Movie,Fantasy,10,9.5,305,2257091
+598,Fairy Tail Part 2,Drama,120,9.0,16,1994770
+599,Angel Beats Season 3,Fantasy,70,8.2,10,4454187
+600,Haikyuu!! Season 2,Fantasy,24,8.9,798,3353586
+601,The Rising of the Shield Hero Movie,Thriller,102,8.8,991,304508
+602,Hunter x Hunter Part 2,Action,26,9.6,230,4909762
+603,Solo Leveling Part 2,Sci-Fi,137,9.5,711,1110063
+604,Clannad Season 3,Thriller,21,7.6,616,4890417
+605,Hell's Paradise,Romance,5,8.3,124,862685
+606,Golden Time Special Episode,Action,84,6.7,222,4384681
+607,Fire Force Special Episode,Thriller,61,7.9,410,2674744
+608,Fullmetal Alchemist Brotherhood,Sports,38,9.2,307,471796
+609,Your Name Season 3,Sci-Fi,43,7.1,371,2071929
+610,Darling in the Franxx Part 2,Slice of Life,38,9.6,513,613932
+611,Clannad Movie,Drama,64,8.4,561,1415843
+612,Kaguya-sama Love is War Part 2,Sci-Fi,103,7.7,919,772630
+613,One Piece Part 2,Action,120,7.9,542,1473536
+614,Tokyo Revengers Special Episode,Fantasy,29,9.8,857,1466783
+615,Bleach Thousand-Year Blood War Movie,Thriller,135,9.0,79,988409
+616,Gintama Season 2,Sports,13,8.3,908,1321780
+617,Tokyo Revengers Season 2,Comedy,127,7.2,672,3466764
+618,Neon Genesis Evangelion Movie,Thriller,48,8.7,3,2005825
+619,Naruto,Slice of Life,119,8.8,908,2886733
+620,Zom 100 Season 2,Adventure,111,7.7,877,1345588
+621,Zom 100,Drama,56,8.1,698,4848144
+622,Dr. Stone,Action,18,9.1,389,284622
+623,Kuroko no Basket Movie,Action,10,9.3,265,1289752
+624,Apothecary Diaries Season 3,Sci-Fi,91,8.2,949,3578574
+625,Summertime Rendering Movie,Action,105,8.1,810,2070672
+626,Fruits Basket,Slice of Life,142,7.9,620,2483933
+627,Attack on Titan Special Episode,Thriller,128,7.8,714,4469109
+628,Gintama Season 2,Romance,5,9.6,914,851163
+629,The Promised Neverland Part 2,Adventure,81,9.6,564,2784597
+630,Naruto Shippuden Special Episode,Action,72,8.0,643,496184
+631,Neon Genesis Evangelion Movie,Thriller,96,9.0,252,2805727
+632,Fullmetal Alchemist Brotherhood Season 2,Action,1,9.3,325,126886
+633,Toradora Season 3,Adventure,20,9.0,62,2798068
+634,Dr. Stone Part 2,Romance,60,7.2,881,4028891
+635,Chainsaw Man Part 2,Action,105,8.6,790,1880219
+636,Tokyo Ghoul Movie,Slice of Life,126,8.0,448,591196
+637,Another,Slice of Life,55,9.6,887,1695762
+638,Akame ga Kill Special Episode,Drama,141,6.7,161,3334700
+639,Akame ga Kill,Fantasy,19,9.8,821,2571968
+640,Naruto Season 3,Drama,110,6.9,850,1466469
+641,Neon Genesis Evangelion Movie,Action,50,7.5,923,1021201
+642,Apothecary Diaries Part 2,Thriller,56,9.5,136,3402522
+643,No Game No Life,Fantasy,147,9.9,352,228072
+644,Boruto Special Episode,Sports,132,8.5,146,3290489
+645,Tokyo Revengers Movie,Comedy,51,7.2,159,4656605
+646,Re:Zero Special Episode,Slice of Life,19,7.2,479,2563835
+647,Re:Zero Season 3,Fantasy,48,9.1,94,4082338
+648,Steins;Gate Special Episode,Slice of Life,21,7.9,845,2483961
+649,Golden Time Season 3,Drama,148,9.7,714,2625932
+650,Naruto Shippuden Part 2,Fantasy,80,6.6,963,2011891
+651,Neon Genesis Evangelion Part 2,Comedy,51,7.5,609,4422745
+652,Vinland Saga Special Episode,Sports,65,7.5,438,1151409
+653,Fire Force Season 2,Drama,56,8.6,854,2760132
+654,Sword Art Online Special Episode,Thriller,64,9.0,384,262178
+655,Chainsaw Man Part 2,Slice of Life,50,9.6,148,1223631
+656,Frieren Beyond Journey's End Season 3,Sports,49,7.5,566,1138988
+657,Neon Genesis Evangelion Season 3,Comedy,112,8.3,410,4577516
+658,Horimiya Season 3,Sci-Fi,14,8.0,364,955216
+659,Neon Genesis Evangelion Season 2,Comedy,145,9.4,418,1444439
+660,Hunter x Hunter Special Episode,Adventure,101,8.8,268,3918357
+661,Dragon Ball Super Season 3,Sports,117,8.2,226,1259511
+662,Death Note Part 2,Sci-Fi,117,6.7,365,921787
+663,Classroom of the Elite Season 3,Adventure,74,9.8,417,2055563
+664,Toradora Part 2,Sci-Fi,29,8.2,828,4404601
+665,Hell's Paradise Movie,Sports,150,6.8,853,2920663
+666,Another Movie,Thriller,16,9.8,905,4980504
+667,Edens Zero,Slice of Life,38,8.1,543,3750292
+668,Cowboy Bebop Season 3,Sports,149,6.7,54,3673376
+669,Clannad Part 2,Action,76,7.9,286,4615608
+670,No Game No Life Season 3,Adventure,54,8.6,308,3288365
+671,Komi Can't Communicate Part 2,Slice of Life,39,7.4,218,2261817
+672,Berserk Part 2,Fantasy,4,9.2,622,585584
+673,Komi Can't Communicate Special Episode,Drama,145,8.0,871,2005851
+674,Parasyte,Thriller,70,9.1,445,4822916
+675,Darling in the Franxx Season 3,Adventure,1,7.8,918,4003146
+676,Chainsaw Man Season 3,Fantasy,108,8.8,617,3803117
+677,Tokyo Ghoul Part 2,Sports,72,8.4,840,4008964
+678,Log Horizon,Thriller,81,8.7,720,3305381
+679,Oregairu Movie,Romance,85,7.0,332,937089
+680,Blue Lock Season 3,Fantasy,52,7.8,469,4904539
+681,Demon Slayer,Comedy,39,9.3,233,2743230
+682,The Promised Neverland,Fantasy,126,8.4,344,2797705
+683,Overlord Season 2,Sports,139,8.0,683,1439929
+684,Solo Leveling Season 2,Drama,43,7.5,683,1605635
+685,That Time I Got Reincarnated as a Slime Season 3,Comedy,103,7.7,347,4879956
+686,Re:Zero,Fantasy,57,8.1,895,3417421
+687,Made in Abyss,Fantasy,42,7.9,674,631296
+688,Black Clover Season 2,Action,112,7.3,903,2863016
+689,Code Geass Movie,Sports,128,8.4,511,2759744
+690,Code Geass Season 3,Sci-Fi,59,6.9,476,571935
+691,Naruto Shippuden Part 2,Romance,77,9.5,697,146698
+692,Apothecary Diaries Season 2,Thriller,10,6.7,340,2356971
+693,Erased,Romance,59,7.9,417,1071913
+694,Another Part 2,Action,29,9.6,676,744897
+695,Fruits Basket Part 2,Sports,140,9.5,636,1236740
+696,Death Note,Sci-Fi,52,8.3,583,4864950
+697,One Punch Man Part 2,Slice of Life,143,8.9,914,2359156
+698,Log Horizon Part 2,Slice of Life,56,6.9,876,1884726
+699,Bleach Thousand-Year Blood War,Thriller,57,9.8,328,2180466
+700,One Piece Season 2,Sci-Fi,49,8.9,371,4709654
+701,Mushoku Tensei Part 2,Adventure,95,9.0,288,722487
+702,Toradora,Comedy,141,9.4,211,3157065
+703,Solo Leveling Season 2,Slice of Life,66,7.0,109,963004
+704,Noragami Season 2,Slice of Life,134,9.2,497,4116645
+705,Frieren Beyond Journey's End Movie,Adventure,143,7.2,445,3764854
+706,Toradora Special Episode,Sports,130,9.7,951,4804417
+707,Naruto Part 2,Sports,132,8.9,97,1070841
+708,Tokyo Ghoul Special Episode,Slice of Life,66,9.4,256,4535127
+709,Kaguya-sama Love is War Season 3,Slice of Life,75,8.4,726,557864
+710,Tokyo Ghoul Season 2,Action,77,8.1,538,4545997
+711,Mushoku Tensei Movie,Sports,127,6.7,246,4849741
+712,Jujutsu Kaisen Part 2,Adventure,62,8.8,26,1882551
+713,Black Clover Special Episode,Romance,16,7.7,331,1552574
+714,Edens Zero Movie,Sports,14,8.0,713,1025303
+715,My Hero Academia Movie,Sports,132,8.2,255,2066861
+716,Tokyo Revengers Season 3,Sci-Fi,76,7.4,853,1952471
+717,No Game No Life,Sports,120,6.7,733,438955
+718,One Punch Man Part 2,Action,146,9.1,547,3386492
+719,Dragon Ball Z,Sports,84,7.3,861,1503721
+720,Mushoku Tensei Movie,Fantasy,110,8.9,248,2497787
+721,Fullmetal Alchemist Brotherhood Movie,Comedy,79,8.3,740,4029388
+722,Re:Zero Movie,Thriller,148,8.5,144,3118002
+723,Naruto,Romance,135,9.3,385,4660326
+724,Tokyo Ghoul Season 2,Action,130,9.7,35,2369646
+725,Parasyte,Fantasy,26,9.1,403,2311005
+726,Overlord Season 3,Sports,147,7.8,902,4110281
+727,Bleach Thousand-Year Blood War,Slice of Life,69,8.2,748,141544
+728,Log Horizon Season 3,Sci-Fi,46,9.9,548,3297011
+729,Naruto Shippuden,Fantasy,112,8.8,144,1307846
+730,One Punch Man Season 3,Action,55,9.7,73,1726502
+731,That Time I Got Reincarnated as a Slime Special Episode,Sci-Fi,102,7.2,28,746314
+732,Attack on Titan Part 2,Sci-Fi,121,8.0,501,3499082
+733,Mushoku Tensei Special Episode,Thriller,47,9.7,435,4902944
+734,Darling in the Franxx,Slice of Life,21,7.9,946,701610
+735,Slam Dunk Movie,Comedy,37,9.1,102,601857
+736,Naruto Shippuden Part 2,Comedy,44,6.8,105,1422558
+737,The Promised Neverland Special Episode,Drama,97,9.1,968,2649411
+738,Fruits Basket Part 2,Slice of Life,52,9.0,542,2711447
+739,Erased Movie,Sci-Fi,140,7.4,292,3080827
+740,Classroom of the Elite Season 3,Adventure,82,6.7,821,1408706
+741,Bleach Thousand-Year Blood War,Sci-Fi,15,8.4,467,2546883
+742,Bleach Thousand-Year Blood War Season 3,Romance,9,8.0,504,4646568
+743,Re:Zero Season 3,Comedy,70,8.4,867,1647068
+744,Re:Zero Season 3,Action,90,9.5,797,3200669
+745,Re:Zero Movie,Comedy,139,9.0,630,4437422
+746,Steins;Gate Movie,Thriller,86,7.4,74,4577491
+747,Another Special Episode,Comedy,61,8.6,859,1451241
+748,Apothecary Diaries Part 2,Sci-Fi,143,9.9,828,1149591
+749,Kaguya-sama Love is War Part 2,Comedy,86,7.5,607,2866167
+750,Mob Psycho 100 Part 2,Fantasy,118,9.5,281,189299
+751,Hell's Paradise Season 3,Action,19,7.6,904,1488886
+752,Oregairu Part 2,Sports,108,8.2,144,987292
+753,Attack on Titan Special Episode,Action,53,7.9,755,3638218
+754,Blue Lock Part 2,Sports,5,9.6,330,3379714
+755,Noragami Special Episode,Comedy,127,9.4,32,2661694
+756,Frieren Beyond Journey's End Part 2,Drama,80,8.9,147,2826730
+757,Chainsaw Man Season 3,Slice of Life,103,8.4,225,3549970
+758,Demon Slayer Part 2,Drama,2,7.8,452,1220934
+759,Vinland Saga Movie,Adventure,97,8.0,131,2445655
+760,Cowboy Bebop Season 3,Sports,36,9.4,521,3806894
+761,Oregairu Part 2,Slice of Life,133,6.6,929,2221183
+762,Steins;Gate Special Episode,Comedy,2,8.1,752,4555478
+763,Erased Special Episode,Action,21,7.7,912,1797843
+764,Made in Abyss Movie,Slice of Life,12,9.0,179,3445284
+765,Akame ga Kill Season 2,Drama,117,9.3,965,1623987
+766,Frieren Beyond Journey's End,Fantasy,53,9.0,436,4752017
+767,Slam Dunk Season 3,Romance,41,9.0,141,1790895
+768,Classroom of the Elite Special Episode,Action,61,8.5,840,1332962
+769,Horimiya Movie,Drama,66,6.9,554,193092
+770,Slam Dunk Part 2,Sci-Fi,121,9.5,359,1774182
+771,Angel Beats,Fantasy,85,8.3,389,2479357
+772,Dr. Stone,Sports,37,9.9,480,2627199
+773,Vinland Saga Part 2,Action,106,7.4,520,137270
+774,Angel Beats Season 3,Fantasy,139,7.7,2,2128442
+775,Solo Leveling Part 2,Fantasy,82,9.8,355,2595251
+776,Overlord,Drama,40,9.3,510,4700839
+777,No Game No Life,Thriller,139,9.4,545,536478
+778,Tokyo Ghoul Movie,Sci-Fi,49,7.6,377,4531676
+779,Darling in the Franxx Season 2,Drama,117,9.6,887,599779
+780,Fire Force Season 2,Sci-Fi,149,9.1,433,1914795
+781,Anohana,Romance,21,8.0,963,3762411
+782,Komi Can't Communicate Special Episode,Drama,108,9.5,213,4519160
+783,Noragami Part 2,Comedy,58,9.2,900,730817
+784,Komi Can't Communicate Season 2,Drama,27,6.7,240,806799
+785,Gintama Season 2,Comedy,130,8.6,196,2927418
+786,Kaguya-sama Love is War Special Episode,Drama,20,7.2,438,4302941
+787,Another Movie,Fantasy,20,6.8,54,3223084
+788,One Punch Man Part 2,Sports,54,9.8,857,1624362
+789,Overlord Movie,Slice of Life,13,9.4,625,3399062
+790,Dr. Stone Part 2,Thriller,87,6.7,411,3371216
+791,Naruto Special Episode,Slice of Life,85,8.3,385,1489437
+792,Frieren Beyond Journey's End Special Episode,Sci-Fi,82,7.2,988,236173
+793,Komi Can't Communicate Movie,Drama,22,7.8,775,1637221
+794,Horimiya Special Episode,Thriller,112,7.1,5,3698027
+795,Angel Beats Movie,Drama,19,6.9,753,4286195
+796,The Eminence in Shadow,Sports,93,7.8,590,2046368
+797,No Game No Life,Action,80,6.9,857,157620
+798,Edens Zero Special Episode,Romance,146,8.4,143,1644744
+799,Vinland Saga Season 2,Action,119,9.2,656,535527
+800,Weathering With You,Adventure,2,7.2,871,3115459
+801,Horimiya Special Episode,Drama,68,9.2,348,2535635
+802,Steins;Gate Season 3,Romance,108,8.2,407,4456405
+803,Dragon Ball Z,Slice of Life,94,8.2,581,3086241
+804,Parasyte Special Episode,Romance,135,9.5,447,337576
+805,That Time I Got Reincarnated as a Slime Movie,Adventure,144,8.8,737,2777851
+806,Code Geass Season 2,Sports,31,7.5,738,963192
+807,Another Special Episode,Adventure,59,7.6,775,2654490
+808,Berserk Part 2,Thriller,19,6.8,789,4947440
+809,Bleach Movie,Slice of Life,16,8.7,518,1144443
+810,Code Geass Season 3,Thriller,12,8.0,39,2170946
+811,One Piece Season 3,Action,10,6.8,688,4079365
+812,Toradora Movie,Thriller,83,8.3,305,2693494
+813,Black Clover Movie,Comedy,10,8.7,978,2222590
+814,Re:Zero,Action,128,8.1,624,3222868
+815,Vinland Saga Season 2,Sci-Fi,24,9.1,952,3808658
+816,Log Horizon,Romance,138,7.0,892,3832591
+817,Golden Time Special Episode,Action,2,9.5,920,4003230
+818,Attack on Titan,Sci-Fi,43,9.2,535,1598667
+819,Horimiya Movie,Thriller,21,8.9,238,3857578
+820,Akame ga Kill,Romance,99,7.9,543,3412346
+821,Dr. Stone,Adventure,147,8.9,106,2354504
+822,Summertime Rendering Part 2,Sci-Fi,3,7.1,179,4709743
+823,Cowboy Bebop Movie,Action,111,6.8,468,3673494
+824,86 Eighty-Six Season 2,Romance,68,8.8,456,3719282
+825,Angel Beats Season 2,Comedy,144,7.8,603,689376
+826,One Piece Season 2,Drama,110,7.7,788,3617227
+827,Fairy Tail Part 2,Drama,68,7.7,87,3993147
+828,Cowboy Bebop Season 3,Fantasy,2,7.0,633,3428857
+829,Attack on Titan,Thriller,1,8.9,137,2282064
+830,Your Name Part 2,Fantasy,50,9.8,762,983638
+831,The Promised Neverland Part 2,Comedy,5,6.8,757,1878682
+832,Oregairu Season 3,Romance,119,7.9,231,1420360
+833,Hunter x Hunter Part 2,Sports,140,7.5,330,3053613
+834,Slam Dunk,Action,129,8.4,780,707719
+835,The Rising of the Shield Hero Special Episode,Action,25,9.5,395,4085173
+836,Angel Beats Season 2,Drama,98,8.1,768,1927828
+837,The Promised Neverland Movie,Fantasy,18,6.6,905,3691168
+838,Death Note Season 3,Drama,7,8.8,531,652637
+839,Bleach Season 3,Fantasy,65,7.5,233,3736853
+840,Komi Can't Communicate,Fantasy,130,8.8,290,473064
+841,Fullmetal Alchemist Brotherhood Special Episode,Comedy,110,9.9,91,3015257
+842,Summertime Rendering Special Episode,Slice of Life,109,8.1,755,2811720
+843,Black Clover Part 2,Slice of Life,100,9.3,147,2888673
+844,Overlord Season 3,Thriller,25,6.9,805,527427
+845,Noragami Part 2,Fantasy,124,9.1,470,3881610
+846,Hunter x Hunter Season 3,Slice of Life,25,6.9,249,3099073
+847,Code Geass,Drama,88,8.0,280,2886556
+848,Blue Lock,Sci-Fi,10,8.4,484,2013669
+849,Neon Genesis Evangelion Season 3,Comedy,85,8.9,143,1445493
+850,Attack on Titan,Romance,84,9.0,248,1657285
+851,Fruits Basket,Slice of Life,136,9.8,350,2759831
+852,Slam Dunk Movie,Sci-Fi,52,6.6,216,4828663
+853,Code Geass Season 3,Action,17,7.6,25,1202350
+854,Classroom of the Elite Special Episode,Romance,45,6.6,317,3743625
+855,86 Eighty-Six Movie,Drama,127,7.2,54,2145594
+856,Death Note Season 2,Action,62,8.6,86,2825184
+857,Sword Art Online Special Episode,Romance,91,9.4,950,1827130
+858,The Eminence in Shadow Movie,Drama,23,8.5,506,1072040
+859,Erased Movie,Action,59,7.8,374,2528776
+860,That Time I Got Reincarnated as a Slime Part 2,Sports,32,8.3,10,1270870
+861,Akame ga Kill Part 2,Romance,137,8.4,565,3092684
+862,Neon Genesis Evangelion Special Episode,Slice of Life,51,9.7,483,3902913
+863,Log Horizon Season 2,Adventure,147,9.3,18,388097
+864,Solo Leveling Part 2,Romance,112,7.4,323,3448952
+865,Dragon Ball Super Season 2,Sci-Fi,139,9.2,947,3581834
+866,Komi Can't Communicate Movie,Action,79,8.6,25,2552893
+867,Demon Slayer Season 3,Sports,120,9.0,564,2151796
+868,Spy x Family Season 2,Action,4,8.2,30,4079075
+869,Attack on Titan Part 2,Drama,85,9.5,758,2111443
+870,Spy x Family,Slice of Life,145,8.1,204,4592603
+871,Code Geass Part 2,Fantasy,140,7.3,245,2135474
+872,Re:Zero,Romance,48,8.6,66,2288352
+873,Cowboy Bebop Special Episode,Fantasy,80,8.1,621,3041017
+874,That Time I Got Reincarnated as a Slime Part 2,Adventure,63,7.6,457,3097671
+875,Spy x Family Special Episode,Sports,105,8.2,845,3332544
+876,Darling in the Franxx Movie,Comedy,52,9.0,466,3532699
+877,Death Note Movie,Action,85,7.9,916,586895
+878,Haikyuu!! Season 3,Romance,70,6.7,845,4618623
+879,That Time I Got Reincarnated as a Slime Movie,Fantasy,85,8.4,118,2066860
+880,Fullmetal Alchemist Brotherhood Movie,Comedy,38,8.6,143,1371014
+881,The Eminence in Shadow Part 2,Fantasy,92,7.1,660,4411301
+882,The Rising of the Shield Hero Special Episode,Sci-Fi,5,9.2,396,4266630
+883,Fairy Tail Season 2,Thriller,134,9.0,846,3157431
+884,Dragon Ball Z,Sports,88,7.5,37,4845956
+885,Fairy Tail Season 2,Drama,71,9.5,745,1940322
+886,Apothecary Diaries Season 2,Drama,54,6.5,754,144777
+887,Chainsaw Man Movie,Romance,146,9.6,88,3605012
+888,That Time I Got Reincarnated as a Slime Part 2,Fantasy,148,6.7,391,442285
+889,One Punch Man Season 2,Action,32,7.2,633,2976042
+890,My Hero Academia Season 2,Action,115,9.4,983,4512491
+891,Mushoku Tensei Movie,Adventure,29,8.5,377,4075194
+892,Steins;Gate Part 2,Sports,146,8.4,321,4150428
+893,Chainsaw Man Special Episode,Adventure,55,7.9,636,4710982
+894,Komi Can't Communicate Part 2,Comedy,124,7.0,757,429444
+895,Demon Slayer Season 2,Comedy,80,7.3,202,1509097
+896,Blue Lock Season 2,Comedy,146,7.3,800,3453906
+897,Spy x Family,Action,85,8.5,790,990661
+898,Fairy Tail Season 2,Comedy,5,7.1,846,3298469
+899,Anohana Season 3,Romance,32,9.8,944,2256348
+900,Summertime Rendering Season 3,Thriller,42,8.9,294,2971397
+901,Log Horizon Season 3,Adventure,86,7.7,431,1131307
+902,No Game No Life Part 2,Romance,144,7.7,401,4126059
+903,Noragami Season 3,Sports,136,9.8,339,1009939
+904,Naruto Special Episode,Slice of Life,32,8.6,218,892167
+905,Erased Part 2,Comedy,27,7.7,316,2566062
+906,Slam Dunk Season 2,Slice of Life,72,7.1,957,244629
+907,Black Clover Part 2,Drama,16,7.7,559,1445947
+908,Gintama Movie,Thriller,103,6.9,81,279132
+909,Horimiya Movie,Adventure,58,9.3,356,2394739
+910,Attack on Titan Special Episode,Comedy,142,7.3,9,1020440
+911,Haikyuu!! Special Episode,Action,144,7.2,400,3978490
+912,Cowboy Bebop,Romance,20,7.8,464,3050459
+913,Mob Psycho 100 Movie,Fantasy,23,7.9,753,2734633
+914,Toradora Season 3,Romance,102,9.6,709,4027532
+915,Boruto Movie,Comedy,11,9.8,274,635427
+916,Dr. Stone,Adventure,64,9.6,226,3498194
+917,Frieren Beyond Journey's End Special Episode,Sports,127,7.2,813,1143221
+918,Komi Can't Communicate,Sci-Fi,5,8.7,695,399574
+919,Made in Abyss Part 2,Fantasy,65,8.5,12,3161492
+920,Dr. Stone Season 2,Adventure,7,8.3,991,183878
+921,Gintama Season 2,Slice of Life,79,7.4,583,2194492
+922,Noragami Part 2,Fantasy,117,6.9,566,2507547
+923,Oregairu Movie,Fantasy,116,9.6,825,1064641
+924,Summertime Rendering,Sports,146,8.3,933,2937646
+925,Dragon Ball Z Part 2,Sports,86,8.0,504,3690973
+926,Tokyo Revengers,Sci-Fi,44,7.5,670,4732668
+927,Fairy Tail,Adventure,113,8.7,366,1308289
+928,Zom 100 Season 3,Drama,33,7.8,765,4622783
+929,Re:Zero Movie,Sports,31,6.7,745,4276533
+930,Naruto Part 2,Slice of Life,88,8.5,44,4460021
+931,Apothecary Diaries Season 3,Fantasy,91,6.5,295,4192306
+932,Oregairu Part 2,Action,122,8.3,967,4311215
+933,That Time I Got Reincarnated as a Slime Season 3,Action,145,9.5,519,3503023
+934,No Game No Life,Drama,108,9.8,224,3446331
+935,Jujutsu Kaisen Season 2,Drama,18,8.2,494,630158
+936,Darling in the Franxx Season 2,Romance,79,9.6,567,3652114
+937,Another,Sci-Fi,141,7.2,198,2748967
+938,Vinland Saga Part 2,Drama,93,7.8,283,3879660
+939,Dr. Stone Special Episode,Slice of Life,32,8.3,752,3864777
+940,Kuroko no Basket Season 2,Comedy,35,9.3,196,598799
+941,Classroom of the Elite Season 3,Thriller,35,6.6,503,2409793
+942,Another Special Episode,Comedy,34,7.8,893,4730025
+943,Chainsaw Man Special Episode,Comedy,58,8.8,106,234792
+944,Fairy Tail Special Episode,Drama,41,6.8,659,1597226
+945,Fire Force Season 3,Comedy,9,9.0,215,1269439
+946,The Promised Neverland Special Episode,Action,90,8.7,88,2105080
+947,Akame ga Kill Movie,Adventure,86,8.5,327,4950107
+948,Kuroko no Basket Special Episode,Drama,76,7.6,362,3586500
+949,Noragami Special Episode,Adventure,122,9.6,535,2012786
+950,Your Name Season 2,Sports,41,6.9,544,4687209
+951,Anohana Season 3,Sci-Fi,4,8.6,178,2422766
+952,Anohana Special Episode,Fantasy,34,9.5,316,2560991
+953,Demon Slayer Season 2,Thriller,11,9.7,62,1351185
+954,Toradora Season 2,Romance,108,9.1,803,3947892
+955,Chainsaw Man Season 2,Sports,4,6.9,423,4275034
+956,Fruits Basket Movie,Slice of Life,83,8.5,6,1098124
+957,Toradora Season 2,Sci-Fi,32,7.5,707,3185948
+958,Erased Movie,Sports,55,9.9,150,1226493
+959,Black Clover,Fantasy,30,8.7,392,2189619
+960,The Rising of the Shield Hero Part 2,Thriller,38,8.8,652,3150256
+961,Hunter x Hunter Movie,Romance,77,8.2,317,496589
+962,Hunter x Hunter Season 2,Thriller,60,7.8,642,2826017
+963,Tokyo Revengers Part 2,Thriller,48,9.7,557,1261942
+964,Edens Zero Movie,Fantasy,29,8.2,493,2283036
+965,Summertime Rendering,Sci-Fi,126,9.0,680,4330717
+966,Black Clover Season 3,Sports,103,7.5,351,920506
+967,Haikyuu!! Part 2,Thriller,48,7.1,977,1859653
+968,Dragon Ball Z Movie,Sci-Fi,74,8.0,568,4802229
+969,Slam Dunk Part 2,Comedy,102,7.4,682,622871
+970,Dragon Ball Super Season 3,Adventure,5,9.9,693,1469781
+971,Tokyo Revengers Season 2,Drama,124,7.8,896,888053
+972,Overlord Movie,Slice of Life,140,7.0,653,2797225
+973,Mushoku Tensei Special Episode,Adventure,59,9.1,962,4858767
+974,Fairy Tail Special Episode,Action,98,8.9,790,3986461
+975,Darling in the Franxx Special Episode,Thriller,124,9.3,710,435566
+976,One Piece Season 3,Thriller,134,9.4,848,4434995
+977,Death Note Special Episode,Adventure,11,7.9,892,4599662
+978,Overlord Special Episode,Romance,1,9.1,289,422601
+979,Weathering With You Special Episode,Adventure,38,7.2,725,4841237
+980,Cowboy Bebop Season 3,Comedy,146,8.1,414,4031370
+981,Attack on Titan Season 3,Action,44,7.1,566,341714
+982,Edens Zero Season 3,Slice of Life,83,7.4,817,1809506
+983,Kuroko no Basket Season 2,Thriller,139,7.8,350,4110939
+984,Golden Time Movie,Romance,125,6.7,147,4594216
+985,The Promised Neverland Season 2,Drama,96,7.9,668,385994
+986,Akame ga Kill,Slice of Life,148,8.6,436,1200637
+987,Naruto Shippuden Special Episode,Sci-Fi,99,8.8,393,2501696
+988,Frieren Beyond Journey's End Movie,Action,117,9.1,632,2893095
+989,Fairy Tail,Sci-Fi,113,9.1,38,4200248
+990,Fullmetal Alchemist Brotherhood Special Episode,Fantasy,23,6.9,360,1291499
+991,That Time I Got Reincarnated as a Slime,Sci-Fi,8,9.2,328,4130263
+992,Berserk Season 2,Drama,109,9.5,436,3605779
+993,The Rising of the Shield Hero Season 3,Romance,18,6.8,65,4729189
+994,Fruits Basket Season 2,Action,85,6.7,443,522268
+995,Oregairu Movie,Sports,57,8.9,324,3490587
+996,No Game No Life Movie,Slice of Life,111,7.4,830,2620600
+997,Hell's Paradise Movie,Action,87,7.3,191,3169541
+998,Oregairu Season 2,Fantasy,19,7.2,778,2532515
+999,My Hero Academia Season 2,Sci-Fi,70,8.8,446,4319764
+1000,That Time I Got Reincarnated as a Slime Season 2,Thriller,85,9.1,28,1894850
